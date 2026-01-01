@@ -1,0 +1,20 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle (Optional, removed for clean look) -->
+  
+  <!-- Abstract Sun / Hair rays -->
+  <path d="M100 20L100 40" stroke="#8686AC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M140 30L130 48" stroke="#8686AC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M60 30L70 48" stroke="#8686AC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M170 60L150 70" stroke="#8686AC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M30 60L50 70" stroke="#8686AC" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Main Face Shape / U logic -->
+  <path d="M50 100C50 100 50 140 100 140C150 140 150 100 150 100" stroke="#272757" stroke-width="12" stroke-linecap="round"/>
+  
+  <!-- Eyes -->
+  <circle cx="75" cy="90" r="8" fill="#272757"/>
+  <circle cx="125" cy="90" r="8" fill="#272757"/>
+  
+  <!-- Cheek / Smile accent -->
+  <path d="M135 125C135 125 145 120 155 125" stroke="#8686AC" stroke-width="6" stroke-linecap="round"/>
+</svg>
